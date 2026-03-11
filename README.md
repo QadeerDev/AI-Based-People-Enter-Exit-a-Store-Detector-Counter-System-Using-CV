@@ -1,4 +1,4 @@
-# 🚀 YOLO People Counter
+# 🚀 AI Basded Peopler Enter and Exit Detector and Counter System 
 
 ![License](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)
 ![Python](https://img.shields.io/badge/Python-3.8%2B-brightgreen.svg)
@@ -51,8 +51,8 @@ A **real-time people counting system** powered by **Ultralytics YOLO v11** that 
 
 ```bash
 # Clone the repository
-git clone https://github.com/SahiL911999/People-counting-entering-exiting-yolo.git
-cd People-counting-entering-exiting-yolo
+git clone https://github.com/QadeerDev/AI-Based-People-Enter-Exit-a-Store-Detector-Counter-System-Using-CV.git
+cd AI-Based-People-Enter-Exit-a-Store-Detector-Counter-System-Using-CV
 
 python -m venv myenv
 cd myenv/Scripts
@@ -267,7 +267,7 @@ This project is licensed under the **AGPL-3.0 License** - see the [Ultralytics L
 
 <div align="center">
 
-**Made with ❤️ using Ultralytics YOLO, Demonstration by Sahil Ranmbail - AI Engineer**
+**Made with ❤️ using Ultralytics YOLO, Demonstration by QadeerDev - AI Engineer**
 
 [⭐ Star this repo](https://github.com/your-username/yolo-people-counter) • [🐛 Report Bug](https://github.com/your-username/yolo-people-counter/issues) • [💡 Request Feature](https://github.com/your-username/yolo-people-counter/issues/new)
 
